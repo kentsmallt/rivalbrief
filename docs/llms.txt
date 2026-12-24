@@ -13,14 +13,24 @@
 ## Related free tools
 
 - [DevSecOps & AI Agent Kits storefront](https://kentsmallt.github.io/devsecops-kits/): Free client-side AI security, GEO and go-to-market micro-tools.
-- [AI Creator Tools Hub](https://kentsmallt.github.io/devsecops-kits/tools/ai-creator-tools/): llms.txt generator, MCP config linter, Shorts safe-zone checker and ecommerce margin calculator.
+- [6 Business & Creator Calculators Hub](https://kentsmallt.github.io/devsecops-kits/kits/): E-commerce profit & CRO, SaaS launch/churn, agency pricing, B2B outreach, creator monetization, and solopreneur AI vault calculators.
+- [AI Creator Tools Hub](https://kentsmallt.github.io/ai-creator-tools/): Standalone 4-in-1 micro-tools hub (llms.txt generator, MCP config linter, Shorts 9:16 safe-zone & SRT cleaner, Shopify margin calculator).
+- [Shorts Studio MCP](https://kentsmallt.github.io/shorts-studio-mcp/): Local Python FFmpeg MCP server for 9:16 Shorts/TikTok/Reels automation.
 
-## Automation & paid kits
+## Pay-Per-Event Apify MCP Actors
 
-- [Shopify Store Intel on Apify](https://apify.com/0xnut6/apify-shopify-store-intel): Shopify competitor prices, catalogs and tech stacks.
-- [Website Tech Stack, Pricing & Contact Extractor on Apify](https://apify.com/0xnut6/apify-website-tech-contact-extractor): Tech stack, pricing and public contact signals from websites.
-- [Pro kits on Gumroad](https://nutty230.gumroad.com/): Offline kits and templates.
+- [AI Readiness & GEO Auditor](https://apify.com/0xnut6/apify-ai-readiness-geo-auditor) ($0.0005/domain)
+- [Email MX Verifier](https://apify.com/0xnut6/apify-email-mx-verifier) ($0.0005/email)
+- [MCP Security Auditor](https://apify.com/0xnut6/apify-mcp-security-auditor) ($0.001/target)
+- [Shopify Store Intel](https://apify.com/0xnut6/apify-shopify-store-intel) ($0.001/store)
+- [Website Tech & Contact Extractor](https://apify.com/0xnut6/apify-website-tech-contact-extractor) ($0.001/URL)
 
-## Optional
+## Verified Pro Kits (Gumroad)
 
-- [Sitemap](https://kentsmallt.github.io/rivalbrief/sitemap.xml)
+- [Gumroad Storefront](https://nutty230.gumroad.com/)
+- [E-Commerce Profit & CRO Command Kit ($19)](https://nutty230.gumroad.com/l/ecommerce-profit-cro-kit)
+- [SecretSweep CI Kit ($29 / $49)](https://nutty230.gumroad.com/l/secretsweep-ci-kit)
+- [MCP Guard Kit ($19 / $39)](https://nutty230.gumroad.com/l/mcp-guard-kit)
+- [AgentCost Guard Kit ($19 / $39)](https://nutty230.gumroad.com/l/agentcost-guard-kit)
+- [ViralMotion Pro ($19 / $39)](https://nutty230.gumroad.com/l/viralmotion-pro)
+- [AI DevSecOps Pro Bundle ($79)](https://nutty230.gumroad.com/l/ai-devsecops-pro-bundle)
