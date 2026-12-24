@@ -1,0 +1,26 @@
+# RivalBrief
+
+> Free competitor analysis tool: compare your landing page with up to 3 competitors and get a Markdown brief covering pricing, calls to action, social proof, positioning gaps and sales battlecards. Pages are read via Context.dev. The CLI and comparison engine are MIT-licensed.
+
+## Web app
+
+- [RivalBrief web app](https://kentsmallt.github.io/rivalbrief/): Paste your URL plus up to 3 competitor URLs (or Markdown) and generate a side-by-side positioning and pricing brief in the browser.
+
+## Source & CLI
+
+- [RivalBrief on GitHub](https://github.com/kentsmallt/rivalbrief): MIT-licensed Python CLI and JavaScript engine for batch competitor briefs, CI checks and saved Markdown workflows.
+
+## Related free tools
+
+- [DevSecOps & AI Agent Kits storefront](https://kentsmallt.github.io/devsecops-kits/): Free client-side AI security, GEO and go-to-market micro-tools.
+- [AI Creator Tools Hub](https://kentsmallt.github.io/devsecops-kits/tools/ai-creator-tools/): llms.txt generator, MCP config linter, Shorts safe-zone checker and ecommerce margin calculator.
+
+## Automation & paid kits
+
+- [Shopify Store Intel on Apify](https://apify.com/0xnut6/apify-shopify-store-intel): Shopify competitor prices, catalogs and tech stacks.
+- [Website Tech Stack, Pricing & Contact Extractor on Apify](https://apify.com/0xnut6/apify-website-tech-contact-extractor): Tech stack, pricing and public contact signals from websites.
+- [Pro kits on Gumroad](https://nutty230.gumroad.com/): Offline kits and templates.
+
+## Optional
+
+- [Sitemap](https://kentsmallt.github.io/rivalbrief/sitemap.xml)
