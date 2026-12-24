@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rivalbrief"
+version = "0.1.0"
+description = "Competitor positioning & pricing briefs from public web pages via Context.dev"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "kentsmallt" }]
+dependencies = []
+
+[project.scripts]
+rivalbrief = "rivalbrief.cli:main"
+
+[project.urls]
+Homepage = "https://kentsmallt.github.io/rivalbrief/"
+Source = "https://github.com/kentsmallt/rivalbrief"
+
+[tool.setuptools]
+packages = ["rivalbrief"]

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RivalBrief — Competitor Positioning & Pricing Briefs via Context.dev</title>
+<meta name="description" content="Free competitor analysis brief: compare your landing page with up to 3 competitors. Pricing, CTAs, social proof, positioning gaps and sales battlecards. Pages read via Context.dev.">
+<link rel="canonical" href="https://kentsmallt.github.io/rivalbrief/">
+<style>
+:root{--ink:#1d2330;--brand:#4f46e5;--bg:#f7f7fb;--card:#fff;--line:#e1e3ee}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:linear-gradient(135deg,#312e81,#4f46e5);color:#fff;padding:2.2rem 1rem 2rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1rem}
+header h1{margin:0 0 .3rem;font-size:2rem}header p{margin:.2rem 0;opacity:.92}
+main{padding:1.2rem 0 3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin:1rem 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+label{display:block;font-weight:600;margin:.5rem 0 .2rem}
+input[type=text],textarea,select{width:100%;padding:.55rem .65rem;border:1px solid #c9cde0;border-radius:8px;font:inherit;background:#fff}
+textarea{min-height:110px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+button{font:inherit;border:0;border-radius:8px;padding:.6rem 1rem;cursor:pointer;background:var(--brand);color:#fff;font-weight:600}
+button.secondary{background:#e8e9f5;color:#312e81}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.8rem}
+.tabs button{background:#e8e9f5;color:#312e81}.tabs button.active{background:var(--brand);color:#fff}
+table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border:1px solid #d8dbe6;padding:.45rem .55rem;vertical-align:top;text-align:left}th{background:#eef2ff}
+.pill{display:inline-block;background:#eef2ff;color:#312e81;border-radius:999px;padding:.1rem .6rem;font-size:.82rem;margin-right:.3rem}
+.err{color:#b91c1c;white-space:pre-wrap}.muted{color:#5b6175;font-size:.9rem}
+pre{white-space:pre-wrap;background:#0f172a;color:#e2e8f0;padding:.9rem;border-radius:8px;font-size:.82rem;max-height:480px;overflow:auto}
+h2{margin:.2rem 0 .6rem;font-size:1.25rem}h3{margin:.8rem 0 .3rem;font-size:1.05rem;color:#4338ca}
+.gap{border-left:4px solid #f59e0b;padding:.2rem .7rem;margin:.35rem 0;background:#fffbeb}
+.adv{border-left:4px solid #10b981;padding:.2rem .7rem;margin:.35rem 0;background:#ecfdf5}
+footer{padding:1.5rem 0;color:#5b6175;font-size:.88rem}
+a{color:#4338ca}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>RivalBrief</h1>
+<p>Compare your landing page with up to 3 competitors: pricing, CTAs, social proof, positioning gaps and sales battlecards — in seconds.</p>
+<p class="muted" style="color:#dfe1ff">Pages are read as clean Markdown through <a style="color:#fff" href="https://www.context.dev" rel="noopener">Context.dev</a>. Analysis runs in your browser; nothing is stored.</p>
+</div></header>
+<main class="wrap">
+<section class="card">
+  <div class="tabs row" style="margin-top:0">
+    <button id="tab-url" class="active" type="button">Fetch URLs (Context.dev)</button>
+    <button id="tab-paste" type="button">Paste Markdown (offline)</button>
+    <button id="sample" class="secondary" type="button">Load sample</button>
+  </div>
+  <div id="mode-url">
+    <label for="you-url">Your page URL</label>
+    <input id="you-url" type="text" placeholder="https://yourproduct.com">
+    <div class="grid">
+      <div><label for="c1">Competitor 1 URL</label><input id="c1" type="text" placeholder="https://competitor-one.com"></div>
+      <div><label for="c2">Competitor 2 URL (optional)</label><input id="c2" type="text"></div>
+    </div>
+    <label for="c3">Competitor 3 URL (optional)</label><input id="c3" type="text">
+  </div>
+  <div id="mode-paste" hidden>
+    <div class="grid">
+      <div><label for="you-md-url">Your page URL (for labeling)</label><input id="you-md-url" type="text" placeholder="https://yourproduct.com">
+        <label for="you-md">Your page Markdown</label><textarea id="you-md"></textarea></div>
+      <div><label for="c1-md-url">Competitor 1 URL (for labeling)</label><input id="c1-md-url" type="text">
+        <label for="c1-md">Competitor 1 Markdown</label><textarea id="c1-md"></textarea></div>
+    </div>
+    <label for="c2-md-url">Competitor 2 URL (optional)</label><input id="c2-md-url" type="text">
+    <label for="c2-md">Competitor 2 Markdown (optional)</label><textarea id="c2-md"></textarea>
+    <p class="muted">Tip: get Markdown for any URL without a key using <code>curl https://r.context.dev/https://example.com</code>, or save a page as Markdown.</p>
+  </div>
+  <div class="row">
+    <button id="run" type="button">Build competitor brief</button>
+    <span id="status" class="muted"></span>
+  </div>
+  <p id="error" class="err" role="alert"></p>
+</section>
+
+<section id="result" class="card" hidden>
+  <h2>Snapshot</h2>
+  <div style="overflow:auto"><table id="snapshot"></table></div>
+  <div class="grid">
+    <div><h3>Gaps to fix on your page</h3><div id="gaps"></div></div>
+    <div><h3>Your advantages to emphasize</h3><div id="advs"></div></div>
+  </div>
+  <h3>Messaging keywords</h3><p id="kw"></p>
+  <h3>Battlecards</h3><div id="cards"></div>
+  <div class="row">
+    <button id="dl-md" class="secondary" type="button">Download Markdown</button>
+    <button id="dl-csv" class="secondary" type="button">Download CSV</button>
+    <button id="dl-json" class="secondary" type="button">Download JSON</button>
+    <button id="copy-md" class="secondary" type="button">Copy Markdown</button>
+  </div>
+  <details style="margin-top:.8rem"><summary>Full Markdown report</summary><pre id="md"></pre></details>
+</section>
+
+<section class="card">
+  <h2>How it works</h2>
+  <ol>
+    <li>Each URL is fetched as clean, rendered Markdown via Context.dev's reader (<code>r.context.dev</code>).</li>
+    <li>A deterministic rule engine extracts the headline, subheadline, prices, free tier, CTAs, social proof, audience phrases and integrations.</li>
+    <li>Your page is compared with competitors to list concrete gaps, advantages, keyword differences and one battlecard per competitor.</li>
+  </ol>
+  <p class="muted">Rule-based extraction is reproducible but not perfect: always verify prices and claims on the live pages. Need batch runs, CI checks or saved Markdown workflows? The open-source CLI does the same analysis: <a href="https://github.com/kentsmallt/rivalbrief">github.com/kentsmallt/rivalbrief</a>.</p>
+</section>
+</main>
+<footer class="wrap">RivalBrief · MIT License · Built with Context.dev · <a href="https://github.com/kentsmallt/rivalbrief">Source</a></footer>
+<script src="engine.js"></script>
+<script src="samples.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
